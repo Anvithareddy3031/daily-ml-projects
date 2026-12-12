@@ -1,5 +1,9 @@
 # Does probability calibration help on breast-cancer diagnosis? (tabular modelling)
 
+**Live demo:** https://tumour-probability.vercel.app (a study project, not a medical tool)
+
+The demo runs logistic regression in the browser, refitted on all 569 records; the scores below come from cross-validation. To rebuild it: `python web/export.py`, then serve `web/site`.
+
 ## Problem
 Predict whether a tumour is benign or malignant from 30 numeric features, and check whether the predicted *probabilities* can be trusted (calibration), not only the class labels.
 
