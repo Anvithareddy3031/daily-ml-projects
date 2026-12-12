@@ -8,3 +8,4 @@ Every project includes runnable code, real results from actually running it, and
 
 | Day | Project | Dataset | Headline result |
 |---|---|---|---|
+| 2026-12-12 | [Calibrated breast-cancer classifier](2026-12-12-calibrated-breast-cancer/) | sklearn breast cancer (CC BY 4.0) | Logistic regression best: acc 0.975, AUC 0.995 vs 0.627 majority baseline; calibration cut booster log loss 0.135→0.100 but not ECE |
