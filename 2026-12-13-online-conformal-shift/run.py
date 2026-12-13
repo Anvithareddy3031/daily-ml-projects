@@ -10,7 +10,7 @@ def one_seed(seed, cfg):
     yh = f(X); res = np.abs(Y - yh); scal, ste = res[cal], res[te]; yt, ph = Y[te], yh[te]
     R = {}
     # baseline: Gaussian interval from training-residual std
-    z = 1.6449; sd = res[tr].std(); R["gaussian"] = C.evaluate(yt, ph, np.full(len(yt), z * sd))
+    R["gaussian"] = C.evaluate(yt, ph, np.full(len(yt), C.gaussian_halfwidth(res[tr])))
     # baseline: quantile regression (5%/95%), CQR-free raw interval
     fq = model.fit(X[tr], Y[tr], w, cfg["hidden"], cfg["epochs"], seed, quantiles=[A / 2, 1 - A / 2])
     q = fq(X[te]); hw = (q[:, 1] - q[:, 0]) / 2; R["quantile_reg"] = C.evaluate(yt, (q[:, 1] + q[:, 0]) / 2, np.maximum(hw, 0))

@@ -20,3 +20,7 @@ def test_aci_beats_static_under_shift():
 def test_data_shapes_and_determinism():
     a = data.make_series(0, 100, 50, 80); assert a.shape == (230,) and np.allclose(a, data.make_series(0, 100, 50, 80))
     X, Y = data.windows(a, 10); assert X.shape == (220, 10) and Y[0] == a[10]
+
+def test_gaussian_halfwidth_covers_normal_residuals():
+    rng = np.random.default_rng(4); r = np.abs(0.5 * rng.standard_normal(20000))
+    assert abs((r <= C.gaussian_halfwidth(r)).mean() - .9) < .01

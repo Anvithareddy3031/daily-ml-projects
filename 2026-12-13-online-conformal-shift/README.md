@@ -2,11 +2,13 @@
 
 **Scaled down:** tiny MLP, 5 seeds, whole experiment runs in ~17 s on 4 CPU cores (budget was 45 min). Everything below was measured by `python run.py`.
 
+**Correction (2026-12-13):** the Gaussian baseline first used the standard deviation of the *absolute* residuals as σ, which made its interval too narrow (coverage 0.532). It now uses the residual RMS (coverage 0.712). The other methods' results are unchanged.
+
 ## Research question
 A neural forecaster is trained on a stationary period, then the noise variance changes (x3, x0.5, x2) and the level drifts. Can online conformal methods keep 90% interval coverage, and at what width cost? Does combining ACI (adaptive miscoverage level) with a rolling score window beat either alone?
 
 ## Data
-Clearly labelled **synthetic** series (`data.py`, no licence issue, generated from the seed): AR(0.6) noise with sigma=0.5 for train/calibration, plus daily (24) and weekly (168) sinusoids; in the 4000-step test period sigma becomes 1.5, 0.25, 1.0 in successive quarters and a level drift of +1.5 is added. Sizes: 3000 train, 1000 calibration, 4000 test.
+Clearly labelled **synthetic** series (`data.py`, no licence issue, generated from the seed): AR(0.6) noise with sigma=0.5 for train/calibration, plus daily (24) and weekly (168) sinusoids; in the 4000-step test period sigma stays 0.5 in the first quarter, then becomes 1.5, 0.25 and 1.0 in the next three, and a level drift rising to +1.5 is added. Sizes: 3000 train, 1000 calibration, 4000 test.
 
 ## Method (all conformal code is my own, `conformal.py`)
 Forecaster: MLP on last 24 values, MSE. Score s_t = |y_t - ŷ_t|. Interval ŷ ± q.
@@ -22,7 +24,7 @@ Gaussian interval (1.645·σ of training residuals), neural quantile regression 
 ## Results (5 seeds, mean ± std; α=0.1, γ=0.02, W=300, ρ=0.995)
 | Method | Coverage (target 0.90) | Mean width | Worst 250-step coverage |
 |---|---|---|---|
-| gaussian | 0.532 ± 0.004 | 1.03 ± 0.01 | 0.226 ± 0.025 |
+| gaussian | 0.712 ± 0.006 | 1.71 ± 0.01 | 0.380 ± 0.021 |
 | quantile_reg | 0.714 ± 0.020 | 1.73 ± 0.08 | 0.389 ± 0.035 |
 | static_split | 0.727 ± 0.007 | 1.80 ± 0.03 | 0.398 ± 0.019 |
 | rolling | 0.882 ± 0.002 | 2.94 ± 0.03 | 0.698 ± 0.021 |
@@ -32,7 +34,7 @@ Gaussian interval (1.645·σ of training residuals), neural quantile regression 
 
 Plots: `results/coverage_over_time.png`, `results/coverage_bars.png`. Raw numbers: `results/results.json`, `results/table.md`.
 
-Findings: static/Gaussian/quantile-regression intervals under-cover badly after the shift (0.53–0.73). All online methods recover; ACI variants hit 0.900 exactly. ACI+rolling gave narrower intervals than plain ACI (3.10 vs 3.45) and better worst-window coverage (0.858 vs 0.828). Note the width of online methods is larger mainly because the shifted test noise really is larger on average; widths are not comparable with the under-covering methods.
+Findings: static/Gaussian/quantile-regression intervals under-cover badly after the shift (0.71–0.73). All online methods recover; ACI variants hit 0.900 exactly. ACI+rolling gave narrower intervals than plain ACI (3.10 vs 3.45) and better worst-window coverage (0.858 vs 0.828). Note the width of online methods is larger mainly because the shifted test noise really is larger on average; widths are not comparable with the under-covering methods.
 
 ## Ablation (ACI + rolling)
 | Ablation | Coverage | Mean width | Worst 250-step coverage |
@@ -52,7 +54,7 @@ Larger γ improves local coverage but widens intervals; shorter windows help loc
 ## Failure cases
 - Even the best method's worst 250-step coverage is ~0.86–0.88, not 0.90: ACI guarantees only long-run coverage; right after a variance jump it under-covers for tens of steps.
 - Short windows would be noisy if shifts were absent (not tested).
-- The Gaussian baseline is weak partly because training residuals are in-sample (overfit), so σ is underestimated; this inflates its failure and is a baseline weakness, not purely a shift effect.
+- The Gaussian baseline takes its scale from in-sample training residuals.
 - Quantile regression was used raw (no CQR calibration).
 
 ## Limitations
@@ -61,7 +63,7 @@ Synthetic data only; one forecaster architecture; one-step-ahead only; abrupt, k
 ## Run
 ```
 pip install -r requirements.txt
-python -m pytest -q tests   # 6 tests
+python -m pytest -q tests   # 7 tests
 python run.py               # config.json fixes everything
 ```
 

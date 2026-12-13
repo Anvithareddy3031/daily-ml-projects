@@ -18,6 +18,10 @@ def conformal_quantile(scores, level, weights=None):
     idx = np.searchsorted(cw, level)
     return s[idx] if idx < n else np.inf
 
+def gaussian_halfwidth(abs_residuals, z=1.6449):
+    """z * residual RMS. The input is |y - yhat|, whose std is NOT the residual std."""
+    return z * np.sqrt(np.mean(np.square(abs_residuals)))
+
 def run_static(cal, test, alpha):
     q = conformal_quantile(cal, 1 - alpha)
     return np.full(len(test), q)
