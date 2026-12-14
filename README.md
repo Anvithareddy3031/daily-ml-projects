@@ -10,3 +10,4 @@ Every project includes runnable code, real results from actually running it, and
 |---|---|---|---|
 | 2026-12-12 | [Calibrated breast-cancer classifier](2026-12-12-calibrated-breast-cancer/) | sklearn breast cancer (CC BY 4.0) | Logistic regression best: acc 0.975, AUC 0.995 vs 0.627 majority baseline; calibration cut booster log loss 0.135→0.100 but not ECE |
 | 2026-12-13 | [Online conformal prediction under shift](2026-12-13-online-conformal-shift/) | synthetic shifted time series | Static split conformal covers 0.727 vs 0.90 target after shift; ACI+rolling window holds 0.900 (5 seeds), narrower than plain ACI (3.10 vs 3.45) |
+| 2026-12-14 | [GPR-GNN under heterophily](2026-12-14-gnn-heterophily-gprgnn/) | synthetic CSBM (own generator) | At h=0 learned-sign GPR-GNN gets 0.673 vs GCN 0.432 / MLP 0.451 (5 seeds); non-negative γ ablation falls to 0.437; near random mixing (h≈0.2–0.35) gains are small |

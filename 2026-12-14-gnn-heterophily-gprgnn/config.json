@@ -1,0 +1,4 @@
+{"n_nodes":1000,"n_classes":4,"n_feat":16,"feat_sep":1.0,"avg_deg":10,
+ "homophily":[0.0,0.1,0.2,0.35,0.5,0.7,0.9],
+ "seeds":[0,1,2,3,4],"hidden":32,"epochs":200,"patience":40,"lr":0.02,"wd":0.0005,"dropout":0.3,
+ "K":8,"ppr_alpha":0.1,"train_frac":0.2,"val_frac":0.2}
