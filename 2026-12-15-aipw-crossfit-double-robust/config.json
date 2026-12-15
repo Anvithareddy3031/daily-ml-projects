@@ -1,0 +1,14 @@
+{
+  "n": 2000,
+  "folds": 5,
+  "seeds": [0, 1, 2, 3, 4],
+  "reps_main": 200,
+  "reps_gbm": 40,
+  "kappa_main": 1.0,
+  "kappa_overlap_grid": [0.5, 1.0, 1.5],
+  "kappa_clip_ablation": 1.5,
+  "clip_main": 0.01,
+  "clip_grid": [0.0, 0.01, 0.05],
+  "true_ate": 1.0,
+  "ci_z": 1.96
+}

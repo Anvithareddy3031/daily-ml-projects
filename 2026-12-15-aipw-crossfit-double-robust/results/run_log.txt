@@ -1,0 +1,14 @@
+ran 65 blocks in 128.1s
+DR out=linear|prop=linear        aipw bias +0.040±0.008 rmse 0.191 cov 0.955 | ipw rmse 0.152 | gcomp rmse 0.092 | naive bias +0.880 | ESS 0.477 extreme 0.062
+DR out=linear|prop=poly2         aipw bias +0.008±0.017 rmse 0.206 cov 0.999 | ipw rmse 0.179 | gcomp rmse 0.092 | naive bias +0.880 | ESS 0.477 extreme 0.062
+DR out=poly2|prop=linear         aipw bias -0.001±0.006 rmse 0.061 cov 0.954 | ipw rmse 0.152 | gcomp rmse 0.059 | naive bias +0.880 | ESS 0.477 extreme 0.062
+DR out=poly2|prop=poly2          aipw bias -0.002±0.006 rmse 0.077 cov 0.962 | ipw rmse 0.179 | gcomp rmse 0.059 | naive bias +0.880 | ESS 0.477 extreme 0.062
+overlap k=0.5                    aipw bias +0.002±0.004 rmse 0.052 cov 0.949 | ipw rmse 0.092 | gcomp rmse 0.051 | naive bias +0.552 | ESS 0.843 extreme 0.001
+overlap k=1.0                    aipw bias -0.002±0.006 rmse 0.077 cov 0.962 | ipw rmse 0.179 | gcomp rmse 0.059 | naive bias +0.880 | ESS 0.477 extreme 0.062
+overlap k=1.5                    aipw bias +0.001±0.006 rmse 0.105 cov 0.953 | ipw rmse 0.205 | gcomp rmse 0.069 | naive bias +1.056 | ESS 0.248 extreme 0.206
+clip=0.0 (k=1.5)                 aipw bias -0.000±0.051 rmse 0.471 cov 0.964 | ipw rmse 0.529 | gcomp rmse 0.069 | naive bias +1.056 | ESS 0.248 extreme 0.206
+clip=0.01 (k=1.5)                aipw bias +0.001±0.006 rmse 0.105 cov 0.953 | ipw rmse 0.205 | gcomp rmse 0.069 | naive bias +1.056 | ESS 0.248 extreme 0.206
+clip=0.05 (k=1.5)                aipw bias -0.000±0.003 rmse 0.080 cov 0.908 | ipw rmse 0.185 | gcomp rmse 0.069 | naive bias +1.056 | ESS 0.248 extreme 0.206
+GBM crossfit=True                aipw bias -0.039±0.049 rmse 0.281 cov 0.965 | ipw rmse 0.606 | gcomp rmse 0.073 | naive bias +0.881 | ESS 0.478 extreme 0.061
+GBM crossfit=False               aipw bias +0.028±0.008 rmse 0.072 cov 0.650 | ipw rmse 0.650 | gcomp rmse 0.072 | naive bias +0.881 | ESS 0.478 extreme 0.061
+poly2 crossfit=False             aipw bias -0.003±0.005 rmse 0.067 cov 0.942 | ipw rmse 0.137 | gcomp rmse 0.058 | naive bias +0.880 | ESS 0.477 extreme 0.062

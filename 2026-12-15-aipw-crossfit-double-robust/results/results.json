@@ -1,0 +1,591 @@
+{
+  "config": {
+    "n": 2000,
+    "folds": 5,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reps_main": 200,
+    "reps_gbm": 40,
+    "kappa_main": 1.0,
+    "kappa_overlap_grid": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "kappa_clip_ablation": 1.5,
+    "clip_main": 0.01,
+    "clip_grid": [
+      0.0,
+      0.01,
+      0.05
+    ],
+    "true_ate": 1.0,
+    "ci_z": 1.96
+  },
+  "configs": {
+    "DR out=linear|prop=linear": {
+      "kappa": 1.0,
+      "outcome_model": "linear",
+      "propensity_model": "linear",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": 0.008320484596736576,
+          "bias_sd": 0.005475466238678002,
+          "rmse_mean": 0.15237946368634275,
+          "rmse_sd": 0.005952099884663776,
+          "empirical_sd_mean": 0.152446069309637
+        },
+        "gcomp": {
+          "bias_mean": 0.009507400441278957,
+          "bias_sd": 0.00601557172866064,
+          "rmse_mean": 0.09204223410317722,
+          "rmse_sd": 0.0019589258635732544,
+          "empirical_sd_mean": 0.09161744636123018
+        },
+        "aipw": {
+          "bias_mean": 0.040445629321690865,
+          "bias_sd": 0.007697765952972573,
+          "rmse_mean": 0.191321104563892,
+          "rmse_sd": 0.005009265680637467,
+          "empirical_sd_mean": 0.18732984448502693
+        }
+      },
+      "aipw_se_mean": 0.17757455205286185,
+      "aipw_ci_coverage_mean": 0.9550000000000001,
+      "aipw_ci_coverage_sd": 0.016583123951776982,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    },
+    "DR out=linear|prop=poly2": {
+      "kappa": 1.0,
+      "outcome_model": "linear",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": -0.04826083000593708,
+          "bias_sd": 0.0116297418052644,
+          "rmse_mean": 0.1794196135235183,
+          "rmse_sd": 0.02195429948757812,
+          "empirical_sd_mean": 0.17298219414060345
+        },
+        "gcomp": {
+          "bias_mean": 0.009507400441278957,
+          "bias_sd": 0.00601557172866064,
+          "rmse_mean": 0.09204223410317722,
+          "rmse_sd": 0.0019589258635732544,
+          "empirical_sd_mean": 0.09161744636123018
+        },
+        "aipw": {
+          "bias_mean": 0.008053826504456473,
+          "bias_sd": 0.017039895855862137,
+          "rmse_mean": 0.2056443070218898,
+          "rmse_sd": 0.027338894196424927,
+          "empirical_sd_mean": 0.2053347350042884
+        }
+      },
+      "aipw_se_mean": 0.23333433720722865,
+      "aipw_ci_coverage_mean": 0.999,
+      "aipw_ci_coverage_sd": 0.002236067977499792,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    },
+    "DR out=poly2|prop=linear": {
+      "kappa": 1.0,
+      "outcome_model": "poly2",
+      "propensity_model": "linear",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": 0.008320484596736576,
+          "bias_sd": 0.005475466238678002,
+          "rmse_mean": 0.15237946368634275,
+          "rmse_sd": 0.005952099884663776,
+          "empirical_sd_mean": 0.152446069309637
+        },
+        "gcomp": {
+          "bias_mean": -0.0005275910588590449,
+          "bias_sd": 0.005466228900121877,
+          "rmse_mean": 0.058690796332643735,
+          "rmse_sd": 0.0012887858933699607,
+          "empirical_sd_mean": 0.05863195339123347
+        },
+        "aipw": {
+          "bias_mean": -0.0013783696616939123,
+          "bias_sd": 0.00553790952138683,
+          "rmse_mean": 0.06132964026600239,
+          "rmse_sd": 0.0026220111635459824,
+          "empirical_sd_mean": 0.061273691473859526
+        }
+      },
+      "aipw_se_mean": 0.06192187311952822,
+      "aipw_ci_coverage_mean": 0.954,
+      "aipw_ci_coverage_sd": 0.02043281674170253,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    },
+    "DR out=poly2|prop=poly2": {
+      "kappa": 1.0,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": -0.04826083000593708,
+          "bias_sd": 0.0116297418052644,
+          "rmse_mean": 0.1794196135235183,
+          "rmse_sd": 0.02195429948757812,
+          "empirical_sd_mean": 0.17298219414060345
+        },
+        "gcomp": {
+          "bias_mean": -0.0005275910588590449,
+          "bias_sd": 0.005466228900121877,
+          "rmse_mean": 0.058690796332643735,
+          "rmse_sd": 0.0012887858933699607,
+          "empirical_sd_mean": 0.05863195339123347
+        },
+        "aipw": {
+          "bias_mean": -0.002204004290912187,
+          "bias_sd": 0.005680384049786473,
+          "rmse_mean": 0.07711029177573786,
+          "rmse_sd": 0.003827013202918704,
+          "empirical_sd_mean": 0.07711195826912201
+        }
+      },
+      "aipw_se_mean": 0.07862802353444691,
+      "aipw_ci_coverage_mean": 0.962,
+      "aipw_ci_coverage_sd": 0.014404860290887946,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    },
+    "overlap k=0.5": {
+      "kappa": 0.5,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.5515490151832572,
+          "bias_sd": 0.004763684696388699,
+          "rmse_mean": 0.5600534737068699,
+          "rmse_sd": 0.0050460941537956005,
+          "empirical_sd_mean": 0.09746386465246759
+        },
+        "ipw": {
+          "bias_mean": -0.028140226530068025,
+          "bias_sd": 0.00683513970818838,
+          "rmse_mean": 0.09151579244496977,
+          "rmse_sd": 0.01159160116223843,
+          "empirical_sd_mean": 0.08714020679039244
+        },
+        "gcomp": {
+          "bias_mean": 0.00259747215714905,
+          "bias_sd": 0.004261807786019954,
+          "rmse_mean": 0.050735527402191075,
+          "rmse_sd": 0.0018460935167302385,
+          "empirical_sd_mean": 0.05064601945342191
+        },
+        "aipw": {
+          "bias_mean": 0.002376485775385473,
+          "bias_sd": 0.00402133698362357,
+          "rmse_mean": 0.052453647180302855,
+          "rmse_sd": 0.0021199587550857083,
+          "empirical_sd_mean": 0.05240424483953704
+        }
+      },
+      "aipw_se_mean": 0.05425627808156923,
+      "aipw_ci_coverage_mean": 0.9490000000000001,
+      "aipw_ci_coverage_sd": 0.007416198487095669,
+      "ess_frac_mean": 0.8425753159123829,
+      "extreme_prop_frac": 0.0011755000000000001
+    },
+    "overlap k=1.0": {
+      "kappa": 1.0,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": -0.04826083000593708,
+          "bias_sd": 0.0116297418052644,
+          "rmse_mean": 0.1794196135235183,
+          "rmse_sd": 0.02195429948757812,
+          "empirical_sd_mean": 0.17298219414060345
+        },
+        "gcomp": {
+          "bias_mean": -0.0005275910588590449,
+          "bias_sd": 0.005466228900121877,
+          "rmse_mean": 0.058690796332643735,
+          "rmse_sd": 0.0012887858933699607,
+          "empirical_sd_mean": 0.05863195339123347
+        },
+        "aipw": {
+          "bias_mean": -0.002204004290912187,
+          "bias_sd": 0.005680384049786473,
+          "rmse_mean": 0.07711029177573786,
+          "rmse_sd": 0.003827013202918704,
+          "empirical_sd_mean": 0.07711195826912201
+        }
+      },
+      "aipw_se_mean": 0.07862802353444691,
+      "aipw_ci_coverage_mean": 0.962,
+      "aipw_ci_coverage_sd": 0.014404860290887946,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    },
+    "overlap k=1.5": {
+      "kappa": 1.5,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 1.0555559137274506,
+          "bias_sd": 0.004081015588494686,
+          "rmse_mean": 1.0597674715036023,
+          "rmse_sd": 0.004389994216434911,
+          "empirical_sd_mean": 0.09457103147806276
+        },
+        "ipw": {
+          "bias_mean": -0.008475232900714835,
+          "bias_sd": 0.010795388909727179,
+          "rmse_mean": 0.20535223078861448,
+          "rmse_sd": 0.017662684433125322,
+          "empirical_sd_mean": 0.2054611427169673
+        },
+        "gcomp": {
+          "bias_mean": 0.00032268663479952944,
+          "bias_sd": 0.004435993881950332,
+          "rmse_mean": 0.06939616460463403,
+          "rmse_sd": 0.0026451748993754076,
+          "empirical_sd_mean": 0.06945628832076203
+        },
+        "aipw": {
+          "bias_mean": 0.0014367417885715384,
+          "bias_sd": 0.006413297056118012,
+          "rmse_mean": 0.10511669746523919,
+          "rmse_sd": 0.0055640881669027495,
+          "empirical_sd_mean": 0.10521458493566734
+        }
+      },
+      "aipw_se_mean": 0.10306160111677183,
+      "aipw_ci_coverage_mean": 0.953,
+      "aipw_ci_coverage_sd": 0.017888543819998298,
+      "ess_frac_mean": 0.24777865672739585,
+      "extreme_prop_frac": 0.20553150000000003
+    },
+    "clip=0.0 (k=1.5)": {
+      "kappa": 1.5,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.0,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 1.0555559137274506,
+          "bias_sd": 0.004081015588494686,
+          "rmse_mean": 1.0597674715036023,
+          "rmse_sd": 0.004389994216434911,
+          "empirical_sd_mean": 0.09457103147806276
+        },
+        "ipw": {
+          "bias_mean": -0.09010038518546107,
+          "bias_sd": 0.023987072534173648,
+          "rmse_mean": 0.5289126542679721,
+          "rmse_sd": 0.17066361148765155,
+          "empirical_sd_mean": 0.522204054074215
+        },
+        "gcomp": {
+          "bias_mean": 0.00032268663479952944,
+          "bias_sd": 0.004435993881950332,
+          "rmse_mean": 0.06939616460463403,
+          "rmse_sd": 0.0026451748993754076,
+          "empirical_sd_mean": 0.06945628832076203
+        },
+        "aipw": {
+          "bias_mean": -8.930403173597057e-05,
+          "bias_sd": 0.05120331890318586,
+          "rmse_mean": 0.47089889096692694,
+          "rmse_sd": 0.3246588438580055,
+          "empirical_sd_mean": 0.4700985006816518
+        }
+      },
+      "aipw_se_mean": 0.17605553002662444,
+      "aipw_ci_coverage_mean": 0.9640000000000001,
+      "aipw_ci_coverage_sd": 0.016733200530681527,
+      "ess_frac_mean": 0.24777865672739585,
+      "extreme_prop_frac": 0.20553150000000003
+    },
+    "clip=0.01 (k=1.5)": {
+      "kappa": 1.5,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 1.0555559137274506,
+          "bias_sd": 0.004081015588494686,
+          "rmse_mean": 1.0597674715036023,
+          "rmse_sd": 0.004389994216434911,
+          "empirical_sd_mean": 0.09457103147806276
+        },
+        "ipw": {
+          "bias_mean": -0.008475232900714835,
+          "bias_sd": 0.010795388909727179,
+          "rmse_mean": 0.20535223078861448,
+          "rmse_sd": 0.017662684433125322,
+          "empirical_sd_mean": 0.2054611427169673
+        },
+        "gcomp": {
+          "bias_mean": 0.00032268663479952944,
+          "bias_sd": 0.004435993881950332,
+          "rmse_mean": 0.06939616460463403,
+          "rmse_sd": 0.0026451748993754076,
+          "empirical_sd_mean": 0.06945628832076203
+        },
+        "aipw": {
+          "bias_mean": 0.0014367417885715384,
+          "bias_sd": 0.006413297056118012,
+          "rmse_mean": 0.10511669746523919,
+          "rmse_sd": 0.0055640881669027495,
+          "empirical_sd_mean": 0.10521458493566734
+        }
+      },
+      "aipw_se_mean": 0.10306160111677183,
+      "aipw_ci_coverage_mean": 0.953,
+      "aipw_ci_coverage_sd": 0.017888543819998298,
+      "ess_frac_mean": 0.24777865672739585,
+      "extreme_prop_frac": 0.20553150000000003
+    },
+    "clip=0.05 (k=1.5)": {
+      "kappa": 1.5,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": true,
+      "clip": 0.05,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 1.0555559137274506,
+          "bias_sd": 0.004081015588494686,
+          "rmse_mean": 1.0597674715036023,
+          "rmse_sd": 0.004389994216434911,
+          "empirical_sd_mean": 0.09457103147806276
+        },
+        "ipw": {
+          "bias_mean": 0.15179896276046914,
+          "bias_sd": 0.006956003044281885,
+          "rmse_mean": 0.18497875315387313,
+          "rmse_sd": 0.010494935285710055,
+          "empirical_sd_mean": 0.10589233897461985
+        },
+        "gcomp": {
+          "bias_mean": 0.00032268663479952944,
+          "bias_sd": 0.004435993881950332,
+          "rmse_mean": 0.06939616460463403,
+          "rmse_sd": 0.0026451748993754076,
+          "empirical_sd_mean": 0.06945628832076203
+        },
+        "aipw": {
+          "bias_mean": -0.0004693997677369888,
+          "bias_sd": 0.00311277110555192,
+          "rmse_mean": 0.07978227248748483,
+          "rmse_sd": 0.003508524374529962,
+          "empirical_sd_mean": 0.07993147675617414
+        }
+      },
+      "aipw_se_mean": 0.06882338888992365,
+      "aipw_ci_coverage_mean": 0.908,
+      "aipw_ci_coverage_sd": 0.02413503677229436,
+      "ess_frac_mean": 0.24777865672739585,
+      "extreme_prop_frac": 0.20553150000000003
+    },
+    "GBM crossfit=True": {
+      "kappa": 1.0,
+      "outcome_model": "gbm",
+      "propensity_model": "gbm",
+      "crossfit": true,
+      "clip": 0.01,
+      "reps_per_seed": 40,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.8813903915619467,
+          "bias_sd": 0.011433697047268413,
+          "rmse_mean": 0.8871494913166142,
+          "rmse_sd": 0.012721025661792796,
+          "empirical_sd_mean": 0.10126632211028605
+        },
+        "ipw": {
+          "bias_mean": -0.5542084044388886,
+          "bias_sd": 0.025511284570960264,
+          "rmse_mean": 0.6063426931262053,
+          "rmse_sd": 0.020257367746783498,
+          "empirical_sd_mean": 0.24595121599874586
+        },
+        "gcomp": {
+          "bias_mean": 0.030513757644124163,
+          "bias_sd": 0.011003128732397994,
+          "rmse_mean": 0.07276876162629477,
+          "rmse_sd": 0.006016367661380495,
+          "empirical_sd_mean": 0.06622698909344765
+        },
+        "aipw": {
+          "bias_mean": -0.03889731816322326,
+          "bias_sd": 0.04858800748172022,
+          "rmse_mean": 0.2811936325847206,
+          "rmse_sd": 0.045963514135216633,
+          "empirical_sd_mean": 0.2785704160842578
+        }
+      },
+      "aipw_se_mean": 0.32839895666033847,
+      "aipw_ci_coverage_mean": 0.9650000000000001,
+      "aipw_ci_coverage_sd": 0.028504385627478437,
+      "ess_frac_mean": 0.4780700708009814,
+      "extreme_prop_frac": 0.0614375
+    },
+    "GBM crossfit=False": {
+      "kappa": 1.0,
+      "outcome_model": "gbm",
+      "propensity_model": "gbm",
+      "crossfit": false,
+      "clip": 0.01,
+      "reps_per_seed": 40,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.8813903915619467,
+          "bias_sd": 0.011433697047268413,
+          "rmse_mean": 0.8871494913166142,
+          "rmse_sd": 0.012721025661792796,
+          "empirical_sd_mean": 0.10126632211028605
+        },
+        "ipw": {
+          "bias_mean": 0.6445402958126343,
+          "bias_sd": 0.01258923751963397,
+          "rmse_mean": 0.6503682858827344,
+          "rmse_sd": 0.013826512504247816,
+          "empirical_sd_mean": 0.08705783799944491
+        },
+        "gcomp": {
+          "bias_mean": 0.027960889529879608,
+          "bias_sd": 0.007846075087462405,
+          "rmse_mean": 0.07195800905862781,
+          "rmse_sd": 0.0029729046657839073,
+          "empirical_sd_mean": 0.06671719230554544
+        },
+        "aipw": {
+          "bias_mean": 0.027516553826843017,
+          "bias_sd": 0.008175876995353553,
+          "rmse_mean": 0.07211229682347058,
+          "rmse_sd": 0.0029311961331452844,
+          "empirical_sd_mean": 0.06703951406732418
+        }
+      },
+      "aipw_se_mean": 0.03488608780240935,
+      "aipw_ci_coverage_mean": 0.65,
+      "aipw_ci_coverage_sd": 0.06373774391990981,
+      "ess_frac_mean": 0.4780700708009814,
+      "extreme_prop_frac": 0.0614375
+    },
+    "poly2 crossfit=False": {
+      "kappa": 1.0,
+      "outcome_model": "poly2",
+      "propensity_model": "poly2",
+      "crossfit": false,
+      "clip": 0.01,
+      "reps_per_seed": 200,
+      "estimators": {
+        "naive": {
+          "bias_mean": 0.880186084589251,
+          "bias_sd": 0.0042126292808887964,
+          "rmse_mean": 0.8854487770294067,
+          "rmse_sd": 0.004763382509047265,
+          "empirical_sd_mean": 0.09654107451949587
+        },
+        "ipw": {
+          "bias_mean": 0.01583574596305448,
+          "bias_sd": 0.010910948863537738,
+          "rmse_mean": 0.13698493839385045,
+          "rmse_sd": 0.016010041529490482,
+          "empirical_sd_mean": 0.13584477837690365
+        },
+        "gcomp": {
+          "bias_mean": -0.0005666877277281434,
+          "bias_sd": 0.005345094750960763,
+          "rmse_mean": 0.05842602213170587,
+          "rmse_sd": 0.0012230755476796145,
+          "empirical_sd_mean": 0.058374588486027376
+        },
+        "aipw": {
+          "bias_mean": -0.0027520745445590356,
+          "bias_sd": 0.004889279602769924,
+          "rmse_mean": 0.06740060774289944,
+          "rmse_sd": 0.0032753611634841672,
+          "empirical_sd_mean": 0.06737683356616227
+        }
+      },
+      "aipw_se_mean": 0.06501797953762536,
+      "aipw_ci_coverage_mean": 0.942,
+      "aipw_ci_coverage_sd": 0.018234582528810443,
+      "ess_frac_mean": 0.47700253707857526,
+      "extreme_prop_frac": 0.061760499999999996
+    }
+  }
+}
