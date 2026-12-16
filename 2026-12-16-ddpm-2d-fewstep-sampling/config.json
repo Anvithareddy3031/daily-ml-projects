@@ -1,0 +1,15 @@
+{
+  "datasets": ["ring8", "spiral", "checker"],
+  "seeds": [0, 1, 2],
+  "n_train": 4000,
+  "n_test": 2000,
+  "n_sample": 2000,
+  "T": 100,
+  "train_steps": 3000,
+  "batch": 256,
+  "lr": 0.002,
+  "hidden": 128,
+  "ema_decay": 0.995,
+  "ddim_steps": [5, 10, 25, 50],
+  "gmm_components": 16
+}
