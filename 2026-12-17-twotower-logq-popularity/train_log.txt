@@ -1,0 +1,45 @@
+[    1s] seed 0 oracle(true affinity): biased R@20=0.168 unbiased R@20=0.263
+[    1s] seed 0 oracle(true affinity+pop prior): biased R@20=0.323 unbiased R@20=0.153
+[    1s] seed 0 popularity: biased R@20=0.126 unbiased R@20=0.003
+[    9s] seed 0 MF-BPR: biased R@20=0.233 unbiased R@20=0.087
+[   32s] seed 0 twotower lam=0.0: biased R@20=0.061 unbiased R@20=0.094
+[   55s] seed 0 twotower lam=0.25: biased R@20=0.091 unbiased R@20=0.107
+[   80s] seed 0 twotower lam=0.5: biased R@20=0.142 unbiased R@20=0.116
+[  103s] seed 0 twotower lam=0.75: biased R@20=0.202 unbiased R@20=0.109
+[  126s] seed 0 twotower lam=1.0: biased R@20=0.238 unbiased R@20=0.089
+[  141s] seed 0 abl linear-towers lam=0.0: biased R@20=0.064 unbiased R@20=0.097
+[  162s] seed 0 abl tau=0.05 lam=0.0: biased R@20=0.054 unbiased R@20=0.083
+[  182s] seed 0 abl tau=0.2 lam=0.0: biased R@20=0.101 unbiased R@20=0.149
+[  197s] seed 0 abl linear-towers lam=1.0: biased R@20=0.234 unbiased R@20=0.089
+[  219s] seed 0 abl tau=0.05 lam=1.0: biased R@20=0.223 unbiased R@20=0.084
+[  240s] seed 0 abl tau=0.2 lam=1.0: biased R@20=0.274 unbiased R@20=0.075
+[  241s] seed 1 oracle(true affinity): biased R@20=0.166 unbiased R@20=0.256
+[  241s] seed 1 oracle(true affinity+pop prior): biased R@20=0.320 unbiased R@20=0.156
+[  241s] seed 1 popularity: biased R@20=0.120 unbiased R@20=0.003
+[  248s] seed 1 MF-BPR: biased R@20=0.233 unbiased R@20=0.087
+[  271s] seed 1 twotower lam=0.0: biased R@20=0.061 unbiased R@20=0.090
+[  293s] seed 1 twotower lam=0.25: biased R@20=0.092 unbiased R@20=0.103
+[  313s] seed 1 twotower lam=0.5: biased R@20=0.144 unbiased R@20=0.112
+[  333s] seed 1 twotower lam=0.75: biased R@20=0.201 unbiased R@20=0.107
+[  354s] seed 1 twotower lam=1.0: biased R@20=0.234 unbiased R@20=0.088
+[  368s] seed 1 abl linear-towers lam=0.0: biased R@20=0.067 unbiased R@20=0.087
+[  389s] seed 1 abl tau=0.05 lam=0.0: biased R@20=0.055 unbiased R@20=0.076
+[  408s] seed 1 abl tau=0.2 lam=0.0: biased R@20=0.106 unbiased R@20=0.140
+[  423s] seed 1 abl linear-towers lam=1.0: biased R@20=0.230 unbiased R@20=0.088
+[  443s] seed 1 abl tau=0.05 lam=1.0: biased R@20=0.225 unbiased R@20=0.083
+[  463s] seed 1 abl tau=0.2 lam=1.0: biased R@20=0.271 unbiased R@20=0.081
+[  464s] seed 2 oracle(true affinity): biased R@20=0.172 unbiased R@20=0.253
+[  464s] seed 2 oracle(true affinity+pop prior): biased R@20=0.315 unbiased R@20=0.150
+[  465s] seed 2 popularity: biased R@20=0.112 unbiased R@20=0.004
+[  472s] seed 2 MF-BPR: biased R@20=0.229 unbiased R@20=0.091
+[  491s] seed 2 twotower lam=0.0: biased R@20=0.062 unbiased R@20=0.095
+[  511s] seed 2 twotower lam=0.25: biased R@20=0.092 unbiased R@20=0.108
+[  532s] seed 2 twotower lam=0.5: biased R@20=0.141 unbiased R@20=0.115
+[  553s] seed 2 twotower lam=0.75: biased R@20=0.198 unbiased R@20=0.110
+[  576s] seed 2 twotower lam=1.0: biased R@20=0.227 unbiased R@20=0.091
+[  591s] seed 2 abl linear-towers lam=0.0: biased R@20=0.066 unbiased R@20=0.095
+[  611s] seed 2 abl tau=0.05 lam=0.0: biased R@20=0.053 unbiased R@20=0.081
+[  633s] seed 2 abl tau=0.2 lam=0.0: biased R@20=0.104 unbiased R@20=0.147
+[  647s] seed 2 abl linear-towers lam=1.0: biased R@20=0.226 unbiased R@20=0.090
+[  668s] seed 2 abl tau=0.05 lam=1.0: biased R@20=0.216 unbiased R@20=0.085
+[  688s] seed 2 abl tau=0.2 lam=1.0: biased R@20=0.265 unbiased R@20=0.080
