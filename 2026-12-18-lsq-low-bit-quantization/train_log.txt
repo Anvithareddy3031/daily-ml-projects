@@ -1,0 +1,15 @@
+seed 0 bits 2 done, 16s
+seed 0 bits 3 done, 28s
+seed 0 bits 4 done, 39s
+seed 1 bits 2 done, 53s
+seed 1 bits 3 done, 64s
+seed 1 bits 4 done, 74s
+seed 2 bits 2 done, 86s
+seed 2 bits 3 done, 96s
+seed 2 bits 4 done, 108s
+seed 3 bits 2 done, 122s
+seed 3 bits 3 done, 135s
+seed 3 bits 4 done, 148s
+seed 4 bits 2 done, 161s
+seed 4 bits 3 done, 174s
+seed 4 bits 4 done, 186s

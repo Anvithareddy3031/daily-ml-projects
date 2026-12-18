@@ -1,0 +1,13 @@
+{"seeds": [0,1,2,3,4], "bits": [2,3,4], "n_train": 1000, "n_test": 500,
+ "fp_epochs": 60, "qat_epochs": 40, "batch": 64, "fp_lr": 0.003, "qat_lr": 0.001, "calib_n": 256,
+ "methods": {
+  "PTQ-max":        {"mode":"fixed","init":"max","qat":false},
+  "PTQ-mse":        {"mode":"fixed","init":"mse","qat":false},
+  "QAT-fixed-max":  {"mode":"fixed","init":"max","qat":true},
+  "QAT-fixed-mse":  {"mode":"fixed","init":"mse","qat":true},
+  "LSQ":            {"mode":"lsq","init":"lsq","qat":true,"gscale":true},
+  "LSQ-noGscale":   {"mode":"lsq","init":"lsq","qat":true,"gscale":false},
+  "LSQ-maxInit":    {"mode":"lsq","init":"max","qat":true,"gscale":true},
+  "LSQ-unitInit":   {"mode":"lsq","init":"one","qat":true,"gscale":true},
+  "LSQ-perChannel": {"mode":"lsq","init":"lsq","qat":true,"gscale":true,"per_channel":true}
+ }}
