@@ -1,0 +1,11 @@
+{"seeds": [0,1,2], "L": 192, "H": 48, "test_stride": 4,
+ "models": {
+  "SeasonalNaive": {"kind":"naive"},
+  "RevLinear": {"kind":"revlinear","epochs":20,"lr":0.003},
+  "DLinear": {"kind":"dlinear","epochs":20,"lr":0.003},
+  "PatchTST": {"kind":"patchtst","epochs":12,"lr":0.001},
+  "PatchTST-noRevIN": {"kind":"patchtst","epochs":12,"lr":0.001,"revin":false},
+  "PatchTST-P1 (no patching)": {"kind":"patchtst","P":1,"S":1,"d":32,"epochs":4,"lr":0.001},
+  "PatchTST-1layer": {"kind":"patchtst","layers":1,"epochs":12,"lr":0.001},
+  "PatchTST-P32S16": {"kind":"patchtst","P":32,"S":16,"epochs":12,"lr":0.001}
+ }}
