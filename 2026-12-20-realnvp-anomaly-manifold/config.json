@@ -1,0 +1,8 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "dim": 8, "latent_dim": 3, "noise": 0.12, "offset": 0.5,
+  "n_train": 4000, "n_val": 1000, "n_test_normal": 1000, "n_test_anom": 250,
+  "flow": {"layers": 6, "hidden": 64, "epochs": 150, "lr": 0.002, "batch": 256, "wd": 1e-5, "input_noise": 0.02},
+  "ae": {"bottleneck": 3, "hidden": 64, "epochs": 150, "lr": 0.002, "batch": 256},
+  "knn_k": 10, "gmm_components": 8
+}

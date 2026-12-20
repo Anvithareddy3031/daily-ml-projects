@@ -1,0 +1,862 @@
+{
+ "0": {
+  "Mahalanobis": {
+   "shuffle2": {
+    "auroc": 0.958192,
+    "auprc": 0.9295372734939717,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.7408560000000001,
+    "auprc": 0.45959839724522383,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.999964,
+    "auprc": 0.9998573888263966,
+    "nonfinite": 0
+   }
+  },
+  "kNN(k=10)": {
+   "shuffle2": {
+    "auroc": 0.9682879999999999,
+    "auprc": 0.9397461944009888,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.7720959999999999,
+    "auprc": 0.46420691384820156,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "IsolationForest": {
+   "shuffle2": {
+    "auroc": 0.650272,
+    "auprc": 0.2961047697748539,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.534404,
+    "auprc": 0.21647075485492057,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.727388,
+    "auprc": 0.2827754700536407,
+    "nonfinite": 0
+   }
+  },
+  "GMM(8)": {
+   "shuffle2": {
+    "auroc": 0.990204,
+    "auprc": 0.980149989271253,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9056839999999999,
+    "auprc": 0.7993927713911402,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "Autoencoder(bn=3)": {
+   "shuffle2": {
+    "auroc": 0.97256,
+    "auprc": 0.942750750953596,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.8430840000000001,
+    "auprc": 0.5303460557385224,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.999268,
+    "auprc": 0.9968698813571956,
+    "nonfinite": 0
+   }
+  },
+  "RealNVP (full)": {
+   "shuffle2": {
+    "auroc": 0.9924519999999999,
+    "auprc": 0.9841671327681986,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.949508,
+    "auprc": 0.8768381610007546,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: 2 layers": {
+   "shuffle2": {
+    "auroc": 0.980556,
+    "auprc": 0.9650551499644484,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.8894799999999999,
+    "auprc": 0.7414940291569481,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no scale (NICE, additive)": {
+   "shuffle2": {
+    "auroc": 0.986768,
+    "auprc": 0.9734208620144825,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9184199999999999,
+    "auprc": 0.8297278566207927,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no s-clamp": {
+   "shuffle2": {
+    "auroc": 0.9927920000000001,
+    "auprc": 0.9842616273223613,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9527079999999999,
+    "auprc": 0.8725769032938667,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no input noise": {
+   "shuffle2": {
+    "auroc": 0.99256,
+    "auprc": 0.9843809096185488,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.953,
+    "auprc": 0.8828384290307336,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  }
+ },
+ "1": {
+  "Mahalanobis": {
+   "shuffle2": {
+    "auroc": 0.949992,
+    "auprc": 0.9158376633951716,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.736384,
+    "auprc": 0.4988567197158096,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "kNN(k=10)": {
+   "shuffle2": {
+    "auroc": 0.9662040000000001,
+    "auprc": 0.9418838403244604,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.79654,
+    "auprc": 0.5252485441086883,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "IsolationForest": {
+   "shuffle2": {
+    "auroc": 0.7571720000000001,
+    "auprc": 0.42256249060886175,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.579652,
+    "auprc": 0.2520904762684981,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.997204,
+    "auprc": 0.9740292369260649,
+    "nonfinite": 0
+   }
+  },
+  "GMM(8)": {
+   "shuffle2": {
+    "auroc": 0.9792799999999999,
+    "auprc": 0.9684789141458598,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.907032,
+    "auprc": 0.8114040476450602,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "Autoencoder(bn=3)": {
+   "shuffle2": {
+    "auroc": 0.982432,
+    "auprc": 0.9653354438205157,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.89946,
+    "auprc": 0.7111995437950189,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "RealNVP (full)": {
+   "shuffle2": {
+    "auroc": 0.990944,
+    "auprc": 0.9827723429013463,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.951332,
+    "auprc": 0.8992591265827442,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: 2 layers": {
+   "shuffle2": {
+    "auroc": 0.986736,
+    "auprc": 0.9756983582692205,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.926088,
+    "auprc": 0.8515148462603552,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no scale (NICE, additive)": {
+   "shuffle2": {
+    "auroc": 0.944044,
+    "auprc": 0.8940166019070686,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.7441800000000001,
+    "auprc": 0.3709410355088979,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no s-clamp": {
+   "shuffle2": {
+    "auroc": 0.9896959999999999,
+    "auprc": 0.9808869550101539,
+    "nonfinite": 14
+   },
+   "offset": {
+    "auroc": 0.9537279999999999,
+    "auprc": 0.8972232719785704,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no input noise": {
+   "shuffle2": {
+    "auroc": 0.9911399999999999,
+    "auprc": 0.9825038142586284,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.952432,
+    "auprc": 0.8982394376863333,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  }
+ },
+ "2": {
+  "Mahalanobis": {
+   "shuffle2": {
+    "auroc": 0.926288,
+    "auprc": 0.8907503632297032,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.7087799999999999,
+    "auprc": 0.39362848235323245,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.99966,
+    "auprc": 0.9985203712841024,
+    "nonfinite": 0
+   }
+  },
+  "kNN(k=10)": {
+   "shuffle2": {
+    "auroc": 0.9632919999999999,
+    "auprc": 0.9313042459365473,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.7635919999999999,
+    "auprc": 0.4251211354103991,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.998348,
+    "auprc": 0.9860595944189839,
+    "nonfinite": 0
+   }
+  },
+  "IsolationForest": {
+   "shuffle2": {
+    "auroc": 0.70822,
+    "auprc": 0.3857374234028107,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.566956,
+    "auprc": 0.24482729970181916,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.421756,
+    "auprc": 0.1628589211330337,
+    "nonfinite": 0
+   }
+  },
+  "GMM(8)": {
+   "shuffle2": {
+    "auroc": 0.9782959999999999,
+    "auprc": 0.9631202309821424,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.8396159999999999,
+    "auprc": 0.6864922823839916,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.999992,
+    "auprc": 0.9999680637450199,
+    "nonfinite": 0
+   }
+  },
+  "Autoencoder(bn=3)": {
+   "shuffle2": {
+    "auroc": 0.967092,
+    "auprc": 0.9345779400457881,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.8185479999999999,
+    "auprc": 0.5042334154654776,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.997372,
+    "auprc": 0.9819315866535068,
+    "nonfinite": 0
+   }
+  },
+  "RealNVP (full)": {
+   "shuffle2": {
+    "auroc": 0.988088,
+    "auprc": 0.9796543241204437,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9343759999999999,
+    "auprc": 0.8514082968316646,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: 2 layers": {
+   "shuffle2": {
+    "auroc": 0.9838520000000001,
+    "auprc": 0.9701987875552217,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.8727079999999998,
+    "auprc": 0.7241324159769731,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.99998,
+    "auprc": 0.9999210078740157,
+    "nonfinite": 0
+   }
+  },
+  "abl: no scale (NICE, additive)": {
+   "shuffle2": {
+    "auroc": 0.987648,
+    "auprc": 0.9746770828326436,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.914244,
+    "auprc": 0.7972228642144344,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no s-clamp": {
+   "shuffle2": {
+    "auroc": 0.988328,
+    "auprc": 0.980289397075037,
+    "nonfinite": 5
+   },
+   "offset": {
+    "auroc": 0.9335359999999999,
+    "auprc": 0.8522011947895303,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no input noise": {
+   "shuffle2": {
+    "auroc": 0.9884240000000001,
+    "auprc": 0.9808779956860585,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.934,
+    "auprc": 0.853864954415722,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  }
+ },
+ "3": {
+  "Mahalanobis": {
+   "shuffle2": {
+    "auroc": 0.900164,
+    "auprc": 0.8367956318195756,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.687084,
+    "auprc": 0.4430891651585236,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "kNN(k=10)": {
+   "shuffle2": {
+    "auroc": 0.9513400000000001,
+    "auprc": 0.9108970453378238,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.803288,
+    "auprc": 0.5173223648277127,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "IsolationForest": {
+   "shuffle2": {
+    "auroc": 0.60764,
+    "auprc": 0.2953825902168976,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.529524,
+    "auprc": 0.225408802327566,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.851316,
+    "auprc": 0.410889783517028,
+    "nonfinite": 0
+   }
+  },
+  "GMM(8)": {
+   "shuffle2": {
+    "auroc": 0.939672,
+    "auprc": 0.9064638337832374,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.845072,
+    "auprc": 0.6944448925092283,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "Autoencoder(bn=3)": {
+   "shuffle2": {
+    "auroc": 0.9724440000000001,
+    "auprc": 0.9488545660555577,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9215519999999999,
+    "auprc": 0.7883144943792789,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "RealNVP (full)": {
+   "shuffle2": {
+    "auroc": 0.9717959999999999,
+    "auprc": 0.9506437777938228,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.93882,
+    "auprc": 0.8656743597330453,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: 2 layers": {
+   "shuffle2": {
+    "auroc": 0.9629400000000001,
+    "auprc": 0.9347446037154552,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.9058200000000001,
+    "auprc": 0.8116750718949931,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no scale (NICE, additive)": {
+   "shuffle2": {
+    "auroc": 0.967204,
+    "auprc": 0.9447018661925429,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.925324,
+    "auprc": 0.8450697770985571,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no s-clamp": {
+   "shuffle2": {
+    "auroc": 0.97086,
+    "auprc": 0.949906036612467,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.938072,
+    "auprc": 0.8575741397918041,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no input noise": {
+   "shuffle2": {
+    "auroc": 0.9704480000000001,
+    "auprc": 0.9479088728169416,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.938908,
+    "auprc": 0.8639664639742342,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  }
+ },
+ "4": {
+  "Mahalanobis": {
+   "shuffle2": {
+    "auroc": 0.9753000000000001,
+    "auprc": 0.9546466880551381,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.829544,
+    "auprc": 0.6107667555884615,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "kNN(k=10)": {
+   "shuffle2": {
+    "auroc": 0.967456,
+    "auprc": 0.9489134686379097,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.844884,
+    "auprc": 0.6070597261612817,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.999744,
+    "auprc": 0.9989739599340077,
+    "nonfinite": 0
+   }
+  },
+  "IsolationForest": {
+   "shuffle2": {
+    "auroc": 0.785104,
+    "auprc": 0.47228888916921963,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.62664,
+    "auprc": 0.2921005982257876,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.615564,
+    "auprc": 0.2245830027359051,
+    "nonfinite": 0
+   }
+  },
+  "GMM(8)": {
+   "shuffle2": {
+    "auroc": 0.9838039999999999,
+    "auprc": 0.9723983998621585,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.946232,
+    "auprc": 0.8549267486294096,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "Autoencoder(bn=3)": {
+   "shuffle2": {
+    "auroc": 0.9852839999999998,
+    "auprc": 0.967330573402057,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.905408,
+    "auprc": 0.6901449101801682,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.999928,
+    "auprc": 0.9997104985031768,
+    "nonfinite": 0
+   }
+  },
+  "RealNVP (full)": {
+   "shuffle2": {
+    "auroc": 0.991212,
+    "auprc": 0.9881323219403961,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.979148,
+    "auprc": 0.9497048038964138,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: 2 layers": {
+   "shuffle2": {
+    "auroc": 0.982428,
+    "auprc": 0.9690608120352285,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.919464,
+    "auprc": 0.7853251582558949,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 0.9997199999999999,
+    "auprc": 0.9987134610719378,
+    "nonfinite": 0
+   }
+  },
+  "abl: no scale (NICE, additive)": {
+   "shuffle2": {
+    "auroc": 0.9901599999999999,
+    "auprc": 0.9846183684597937,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.974168,
+    "auprc": 0.9347597969139414,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no s-clamp": {
+   "shuffle2": {
+    "auroc": 0.991544,
+    "auprc": 0.9878457405651304,
+    "nonfinite": 18
+   },
+   "offset": {
+    "auroc": 0.979108,
+    "auprc": 0.9476123396556719,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  },
+  "abl: no input noise": {
+   "shuffle2": {
+    "auroc": 0.9916640000000001,
+    "auprc": 0.9887020454728809,
+    "nonfinite": 0
+   },
+   "offset": {
+    "auroc": 0.977132,
+    "auprc": 0.9440745662009041,
+    "nonfinite": 0
+   },
+   "cluster": {
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "nonfinite": 0
+   }
+  }
+ }
+}
