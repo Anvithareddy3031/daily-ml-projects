@@ -1,0 +1,5 @@
+{"seeds":[0,1,2],"epochs":60,"batch":128,"lr":0.003,"wd":1e-5,"emb":64,"proj":128,"tau":0.2,
+ "label_budgets":[20,100],"n_test":500,
+ "aug":{"shift":2,"noise":0.15,"erase":3,"scale":0.3},
+ "vicreg":{"sim":25.0,"var":25.0,"cov":1.0},"barlow_lambda":0.005,
+ "ablate_batches":[16,128],"sup_epochs":150}
