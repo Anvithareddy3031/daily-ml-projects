@@ -1,0 +1,40 @@
+{
+ "n_agents": 3,
+ "size": 5,
+ "horizon": 25,
+ "n_envs": 16,
+ "env_steps": 200000,
+ "eps_steps": 80000,
+ "eps_end": 0.05,
+ "buffer": 50000,
+ "warmup": 1000,
+ "batch": 128,
+ "hidden": 64,
+ "lr": 0.001,
+ "gamma": 0.95,
+ "target_every": 200,
+ "n_evals": 20,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "penalties": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  2.0
+ ],
+ "main_methods": [
+  "iql",
+  "vdn",
+  "qmix",
+  "ow_vdn",
+  "ow_qmix"
+ ],
+ "final_evals": 5
+}
