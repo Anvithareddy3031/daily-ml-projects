@@ -1,0 +1,40 @@
+seed 0 step 100 pairs 2 loss 0.8674 acc 0.5000
+seed 0 step 200 pairs 2 loss 0.7570 acc 0.5885
+seed 0 step 300 pairs 2 loss 0.0043 acc 1.0000
+seed 0 step 400 pairs 3 loss 0.0518 acc 0.9970
+seed 0 step 500 pairs 4 loss 0.0022 acc 0.9985
+seed 0 step 600 pairs 5 loss 0.0022 acc 0.9940
+seed 0 step 700 pairs 6 loss 0.0087 acc 0.9970
+seed 0: acc 0.997 steps 700 exact=0.997 atp=0.875 ig_in_5=0.997 ig_act_5=0.996 delta_norm=0.830 random=0.298 greedy=0.995 [128s]
+seed 1 step 100 pairs 2 loss 0.8618 acc 0.5090
+seed 1 step 200 pairs 2 loss 0.7988 acc 0.5195
+seed 1 step 300 pairs 2 loss 0.0055 acc 1.0000
+seed 1 step 400 pairs 3 loss 0.0038 acc 1.0000
+seed 1 step 500 pairs 4 loss 0.0017 acc 1.0000
+seed 1 step 600 pairs 5 loss 0.0085 acc 0.9990
+seed 1 step 700 pairs 6 loss 0.0052 acc 0.9980
+seed 1: acc 0.998 steps 700 exact=0.996 atp=0.863 ig_in_5=0.996 ig_act_5=0.994 delta_norm=0.822 random=0.325 greedy=0.995 [126s]
+seed 2 step 100 pairs 2 loss 0.8488 acc 0.5205
+seed 2 step 200 pairs 2 loss 0.8319 acc 0.5220
+seed 2 step 300 pairs 2 loss 0.0106 acc 1.0000
+seed 2 step 400 pairs 3 loss 0.0335 acc 0.9875
+seed 2 step 500 pairs 4 loss 0.0332 acc 0.9935
+seed 2 step 600 pairs 5 loss 0.0089 acc 0.9990
+seed 2 step 700 pairs 6 loss 0.0490 acc 0.9945
+seed 2: acc 0.994 steps 700 exact=0.997 atp=0.838 ig_in_5=0.997 ig_act_5=0.996 delta_norm=0.802 random=0.269 greedy=0.996 [117s]
+seed 3 step 100 pairs 2 loss 0.8978 acc 0.4990
+seed 3 step 200 pairs 2 loss 0.1633 acc 0.9875
+seed 3 step 300 pairs 3 loss 0.0141 acc 0.9980
+seed 3 step 400 pairs 4 loss 0.4034 acc 0.7515
+seed 3 step 500 pairs 4 loss 0.0203 acc 0.9910
+seed 3 step 600 pairs 5 loss 0.0133 acc 0.9940
+seed 3 step 700 pairs 6 loss 0.0272 acc 0.9930
+seed 3: acc 0.993 steps 700 exact=0.993 atp=0.828 ig_in_5=0.993 ig_act_5=0.987 delta_norm=0.800 random=0.276 greedy=0.992 [135s]
+seed 4 step 100 pairs 2 loss 0.8461 acc 0.4925
+seed 4 step 200 pairs 2 loss 0.8559 acc 0.5055
+seed 4 step 300 pairs 2 loss 0.0046 acc 1.0000
+seed 4 step 400 pairs 3 loss 0.0030 acc 1.0000
+seed 4 step 500 pairs 4 loss 0.0113 acc 1.0000
+seed 4 step 600 pairs 5 loss 0.0037 acc 0.9965
+seed 4 step 700 pairs 6 loss 0.0042 acc 0.9995
+seed 4: acc 0.999 steps 700 exact=0.992 atp=0.860 ig_in_5=0.992 ig_act_5=0.990 delta_norm=0.816 random=0.251 greedy=0.990 [151s]
