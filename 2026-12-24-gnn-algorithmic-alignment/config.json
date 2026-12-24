@@ -1,0 +1,14 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "train": {"family": "er", "n": 16, "batch_graphs": 32, "iters": 3000, "lr": 0.003, "grad_clip": 1.0},
+  "model": {"dim": 32, "fixed_depth": 8},
+  "weights": {"low": 0.2, "high": 1.0},
+  "mean_degree": 4.0,
+  "test_seed": 10000,
+  "tests": {
+    "er16": ["er", 16, 128], "er32": ["er", 32, 64], "er64": ["er", 64, 32],
+    "er128": ["er", 128, 16], "er256": ["er", 256, 8],
+    "grid64": ["grid", 64, 32], "ring64": ["ring", 64, 32]
+  },
+  "variants": ["aligned", "agg_mean", "agg_sum", "agg_attn", "no_hints", "bottleneck", "fixed_depth"]
+}

@@ -1,0 +1,9 @@
+training max distance 3.925 max depth 7
+aligned   dist_seen/depth_seen      nodes= 574 mae=0.213±0.164 bias=-0.206
+aligned   dist_seen/depth_unseen    nodes=  25 mae=0.977±0.592 bias=-0.977
+aligned   dist_unseen/depth_seen    nodes= 105 mae=0.846±0.604 bias=-0.846
+aligned   dist_unseen/depth_unseen  nodes=1312 mae=5.914±3.057 bias=-3.100
+no_hints  dist_seen/depth_seen      nodes= 574 mae=0.236±0.395 bias=+0.221
+no_hints  dist_seen/depth_unseen    nodes=  25 mae=0.227±0.305 bias=+0.197
+no_hints  dist_unseen/depth_seen    nodes= 105 mae=0.203±0.205 bias=+0.055
+no_hints  dist_unseen/depth_unseen  nodes=1312 mae=1.208±0.474 bias=-0.814
