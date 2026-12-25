@@ -1,0 +1,5 @@
+seed 0 done at 174s  softmax:0.799  ensemble:0.857  sngp:0.954
+seed 1 done at 329s  softmax:0.803  ensemble:0.852  sngp:0.950
+seed 2 done at 505s  softmax:0.825  ensemble:0.858  sngp:0.952
+seed 3 done at 712s  softmax:0.808  ensemble:0.858  sngp:0.949
+seed 4 done at 937s  softmax:0.811  ensemble:0.858  sngp:0.952
