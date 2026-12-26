@@ -1,0 +1,22 @@
+{
+  "env": {"size": 20, "wall_frac": 0.15, "lava_frac": 0.08, "slip": 0.1, "gamma": 0.98,
+          "step_reward": -0.01, "goal_reward": 1.0, "lava_reward": -1.0, "min_start_dist": 10},
+  "data": {"horizon": 50,
+           "datasets": {"expert-20k": {"eps": 0.05, "n": 20000},
+                        "medium-20k": {"eps": 0.5, "n": 20000},
+                        "random-20k": {"eps": 1.0, "n": 20000},
+                        "medium-2k": {"eps": 0.5, "n": 2000},
+                        "uniform-sa-20k": {"eps": null, "n": 20000}}},
+  "train": {"hidden": 128, "batch": 256, "steps": 10000, "lr": 0.001, "target_tau": 0.005,
+            "cql_alpha": 1.0, "bcq_threshold": 0.3, "top_frac": 0.1, "features": "onehot"},
+  "methods": ["bc", "topbc", "dqn", "bcq", "cql"],
+  "ablation_datasets": ["expert-20k", "medium-20k", "random-20k"],
+  "ablations": {"alpha=0.03": {"cql_alpha": 0.03}, "alpha=0.1": {"cql_alpha": 0.1},
+                "alpha=0.3": {"cql_alpha": 0.3}, "alpha=3": {"cql_alpha": 3.0},
+                "push-down only": {"cql_variant": "down_only"},
+                "mean instead of logsumexp": {"cql_variant": "mean"},
+                "no double-Q": {"double_q": false},
+                "coordinate features": {"features": "fourier"}},
+  "dqn_ablations": ["coordinate features"],
+  "seeds": [0, 1, 2, 3, 4]
+}
