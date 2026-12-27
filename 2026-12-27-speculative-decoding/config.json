@@ -1,0 +1,20 @@
+{
+  "seeds": [0, 1, 2],
+  "block": 160,
+  "target": {"d": 192, "layers": 4, "heads": 4, "steps": 1800, "batch": 24, "lr": 0.0015},
+  "draft": {"d": 64, "layers": 1, "heads": 4, "steps": 1500, "batch": 24, "lr": 0.004},
+  "tiny_draft": {"d": 24, "layers": 1, "heads": 2},
+  "prompt_len": 48,
+  "new_tokens": 100,
+  "val_prompts": 8,
+  "test_prompts": 20,
+  "fixed_k": [1, 2, 4, 8],
+  "taus": [0.1, 0.2, 0.4, 0.6, 0.8],
+  "k_max": 8,
+  "ngram_k": [2, 4, 8],
+  "temperature": 1.0,
+  "extra_temperatures": [0.0, 0.5],
+  "exactness_samples": 100000,
+  "train_threads": 4,
+  "eval_threads": 1
+}
