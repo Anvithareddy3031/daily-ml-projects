@@ -1,0 +1,27 @@
+{
+  "seeds": [0, 1, 2],
+  "d": 64,
+  "heads": 4,
+  "layers": 3,
+  "steps": 3000,
+  "batch": 64,
+  "lr": 0.003,
+  "weight_decay": 0.01,
+  "scales": [1, 2, 4],
+  "eval_examples": 1000,
+  "workers": 4,
+  "variants": {
+    "none":       {"pos": "none"},
+    "learned":    {"pos": "learned"},
+    "sinusoidal": {"pos": "sinusoidal"},
+    "rope":       {"pos": "rope"},
+    "alibi":      {"pos": "alibi"}
+  },
+  "ablations": {
+    "rope_base100":     {"pos": "rope", "rope_base": 100.0},
+    "alibi_slope_x025": {"pos": "alibi", "slope_scale": 0.25},
+    "alibi_slope_x4":   {"pos": "alibi", "slope_scale": 4.0},
+    "rope_fixedlen":    {"pos": "rope", "fixed_length": true},
+    "alibi_fixedlen":   {"pos": "alibi", "fixed_length": true}
+  }
+}
