@@ -1,0 +1,90 @@
+{
+ "rope": {
+  "1": {
+   "acc": 0.9998999834060669,
+   "acc_by_quarter": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.06610000133514404,
+   "best_shift": 0,
+   "best_shift_agreement": 0.9998999834060669,
+   "matches_results_json": true
+  },
+  "2": {
+   "acc": 0.03894999995827675,
+   "acc_by_quarter": [
+    0.03280000016093254,
+    0.04100000113248825,
+    0.041200000792741776,
+    0.040800001472234726
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.07524999976158142,
+   "best_shift": 6,
+   "best_shift_agreement": 0.11214285343885422,
+   "matches_results_json": true
+  },
+  "4": {
+   "acc": 0.06802500039339066,
+   "acc_by_quarter": [
+    0.07479999959468842,
+    0.08420000225305557,
+    0.05900000035762787,
+    0.054099999368190765
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.10837499797344208,
+   "best_shift": 6,
+   "best_shift_agreement": 0.08258823305368423,
+   "matches_results_json": true
+  }
+ },
+ "alibi": {
+  "1": {
+   "acc": 0.9962999820709229,
+   "acc_by_quarter": [
+    0.9959999918937683,
+    0.9934999942779541,
+    0.9950000047683716,
+    0.9975000023841858
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.06620000302791595,
+   "best_shift": 0,
+   "best_shift_agreement": 0.9962999820709229,
+   "matches_results_json": true
+  },
+  "2": {
+   "acc": 0.8695499897003174,
+   "acc_by_quarter": [
+    0.973800003528595,
+    0.8845999836921692,
+    0.7480000257492065,
+    0.8718000054359436
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.07455000281333923,
+   "best_shift": 0,
+   "best_shift_agreement": 0.8695499897003174,
+   "matches_results_json": true
+  },
+  "4": {
+   "acc": 0.5244250297546387,
+   "acc_by_quarter": [
+    0.8184999823570251,
+    0.4316999912261963,
+    0.37560001015663147,
+    0.47189998626708984
+   ],
+   "non_symbol_fraction": 0.0,
+   "most_common_prediction_fraction": 0.10957500338554382,
+   "best_shift": 0,
+   "best_shift_agreement": 0.5244250297546387,
+   "matches_results_json": true
+  }
+ }
+}
