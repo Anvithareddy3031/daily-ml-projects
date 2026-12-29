@@ -1,0 +1,10 @@
+{
+  "data": {"d": 20, "n_train": 1000, "n_test": 4000, "noise": 1.0, "kappas": [0.0, 1.0, 2.0, 4.0]},
+  "train": {"epochs": 200, "batch": 128, "lr": 0.003, "weight_decay": 0.001, "val_frac": 0.2,
+            "rep_width": 64, "head_width": 32, "sinkhorn_eps": 0.1, "sinkhorn_iters": 10},
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "dev_seeds": [100, 101, 102, 103, 104],
+  "dev_kappa": 2.0,
+  "alphas": [0.01, 0.1, 0.3, 1.0, 3.0],
+  "ipms": ["linear", "rbf", "wass"]
+}
