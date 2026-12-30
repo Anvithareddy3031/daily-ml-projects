@@ -1,0 +1,11 @@
+{
+  "data": {"n_items": 1000, "n_clusters": 20, "n_users": 4000, "min_len": 12, "max_len": 34,
+           "n_succ": 3, "succ_weights": [0.5, 0.3, 0.2],
+           "w_lag1": 0.35, "w_lag2": 0.25, "w_interest": 0.30, "w_noise": 0.10, "zipf": 1.0},
+  "model": {"d": 64, "n_layers": 2, "n_heads": 2, "dropout": 0.2, "context": 32,
+            "positional": true, "ffn": true},
+  "train": {"lr": 0.003, "batch": 128, "max_epochs": 40, "eval_every": 5, "patience": 3},
+  "seeds": [0, 1, 2, 3, 4],
+  "size_sweep": {"n_users": [1000, 16000], "seeds": [0, 1, 2]},
+  "workers": 4
+}

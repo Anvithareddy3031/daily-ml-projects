@@ -1,0 +1,15 @@
+[1/15    201s] seed 0 sasrec_bce1          hr 0.3438 ehr 0.3504 kl 2.525 ep 50/80 194s
+[2/15    202s] seed 2 sasrec_ce            hr 0.4457 ehr 0.4500 kl 1.706 ep 30/60 195s
+[3/15    244s] seed 1 sasrec_ce            hr 0.4642 ehr 0.4569 kl 1.729 ep 50/80 237s
+[4/15    272s] seed 0 sasrec_ce            hr 0.4627 ehr 0.4618 kl 1.681 ep 60/90 265s
+[5/15    444s] seed 2 sasrec_bce1          hr 0.3533 ehr 0.3498 kl 2.538 ep 110/120 238s
+[6/15    493s] seed 1 sasrec_bce1          hr 0.3623 ehr 0.3577 kl 2.570 ep 120/120 288s
+[7/15    777s] seed 0 sasrec_bce64         hr 0.4512 ehr 0.4568 kl 1.673 ep 100/120 528s
+[8/15    777s] seed 1 sasrec_bce64         hr 0.4650 ehr 0.4563 kl 1.677 ep 120/120 502s
+[9/15    945s] seed 0 sasrec_gbce64        hr 0.4667 ehr 0.4637 kl 1.616 ep 80/110 448s
+[10/15    998s] seed 2 sasrec_bce64         hr 0.4432 ehr 0.4505 kl 1.686 ep 100/120 550s
+[11/15   1093s] seed 2 sasrec_gbce64        hr 0.4475 ehr 0.4471 kl 1.664 ep 50/80 313s
+[12/15   1255s] seed 1 sasrec_gbce64        hr 0.4627 ehr 0.4568 kl 1.645 ep 110/120 474s
+[13/15   1271s] seed 0 sasrec_ss64          hr 0.4590 ehr 0.4606 kl 2.675 ep 50/80 323s
+[14/15   1456s] seed 1 sasrec_ss64          hr 0.4667 ehr 0.4581 kl 2.885 ep 110/120 453s
+[15/15   1515s] seed 2 sasrec_ss64          hr 0.4562 ehr 0.4556 kl 2.874 ep 90/120 418s

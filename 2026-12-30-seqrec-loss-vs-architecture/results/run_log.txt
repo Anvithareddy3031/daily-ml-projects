@@ -1,0 +1,140 @@
+[1/107      3s] seed 2 size1000:popularity  hr 0.1190 ehr 0.1112 
+[1/107      3s] seed 2 size1000:markov1     hr 0.3400 ehr 0.3684 
+[1/107      3s] seed 2 size1000:markov_lag12 hr 0.4410 ehr 0.4670 
+[1/107      3s] seed 2 size1000:oracle      hr 0.7140 ehr 0.7379 
+[2/107      3s] seed 0 size1000:popularity  hr 0.1310 ehr 0.1238 
+[2/107      3s] seed 0 size1000:markov1     hr 0.3860 ehr 0.3823 
+[2/107      3s] seed 0 size1000:markov_lag12 hr 0.4850 ehr 0.4905 
+[2/107      3s] seed 0 size1000:oracle      hr 0.7330 ehr 0.7419 
+[3/107      3s] seed 1 size1000:popularity  hr 0.1100 ehr 0.1142 
+[3/107      3s] seed 1 size1000:markov1     hr 0.3780 ehr 0.3733 
+[3/107      3s] seed 1 size1000:markov_lag12 hr 0.4820 ehr 0.4804 
+[3/107      3s] seed 1 size1000:oracle      hr 0.7530 ehr 0.7311 
+[4/107     24s] seed 0 size16000:popularity hr 0.1220 ehr 0.1226 
+[4/107     24s] seed 0 size16000:markov1    hr 0.4846 ehr 0.4839 
+[4/107     24s] seed 0 size16000:markov_lag12 hr 0.6702 ehr 0.6665 
+[4/107     24s] seed 0 size16000:oracle     hr 0.7407 ehr 0.7393 
+[5/107     36s] seed 1 size1000:sasrec_ce   hr 0.3400 ehr 0.3401 kl 2.616 ep 40/40 31s
+[6/107     40s] seed 0 size1000:sasrec_ce   hr 0.3430 ehr 0.3527 kl 2.544 ep 40/40 35s
+[7/107     40s] seed 1 size16000:popularity hr 0.1171 ehr 0.1167 
+[7/107     40s] seed 1 size16000:markov1    hr 0.4793 ehr 0.4771 
+[7/107     40s] seed 1 size16000:markov_lag12 hr 0.6554 ehr 0.6601 
+[7/107     40s] seed 1 size16000:oracle     hr 0.7284 ehr 0.7335 
+[8/107     41s] seed 2 size1000:sasrec_ce   hr 0.3100 ehr 0.3343 kl 2.662 ep 40/40 35s
+[9/107     56s] seed 2 size16000:popularity hr 0.1129 ehr 0.1108 
+[9/107     56s] seed 2 size16000:markov1    hr 0.4753 ehr 0.4779 
+[9/107     56s] seed 2 size16000:markov_lag12 hr 0.6586 ehr 0.6611 
+[9/107     56s] seed 2 size16000:oracle     hr 0.7371 ehr 0.7369 
+[10/107     59s] seed 0 popularity           hr 0.1242 ehr 0.1211 
+[10/107     59s] seed 0 markov1              hr 0.4530 ehr 0.4553 
+[10/107     59s] seed 0 markov_lag12         hr 0.6285 ehr 0.6254 
+[10/107     59s] seed 0 oracle               hr 0.7438 ehr 0.7379 
+[11/107     63s] seed 1 popularity           hr 0.1123 ehr 0.1162 
+[11/107     63s] seed 1 markov1              hr 0.4625 ehr 0.4536 
+[11/107     63s] seed 1 markov_lag12         hr 0.6350 ehr 0.6233 
+[11/107     63s] seed 1 oracle               hr 0.7368 ehr 0.7329 
+[12/107     66s] seed 2 popularity           hr 0.1207 ehr 0.1116 
+[12/107     66s] seed 2 markov1              hr 0.4415 ehr 0.4480 
+[12/107     66s] seed 2 markov_lag12         hr 0.6098 ehr 0.6203 
+[12/107     66s] seed 2 oracle               hr 0.7310 ehr 0.7368 
+[13/107     70s] seed 3 popularity           hr 0.1010 ehr 0.1045 
+[13/107     70s] seed 3 markov1              hr 0.4382 ehr 0.4426 
+[13/107     70s] seed 3 markov_lag12         hr 0.6270 ehr 0.6166 
+[13/107     70s] seed 3 oracle               hr 0.7342 ehr 0.7289 
+[14/107     74s] seed 4 popularity           hr 0.1130 ehr 0.1116 
+[14/107     74s] seed 4 markov1              hr 0.4417 ehr 0.4469 
+[14/107     74s] seed 4 markov_lag12         hr 0.6255 ehr 0.6200 
+[14/107     74s] seed 4 oracle               hr 0.7372 ehr 0.7308 
+[15/107    204s] seed 0 sasrec_ce            hr 0.4622 ehr 0.4580 kl 1.666 ep 25/40 126s
+[16/107    314s] seed 1 sasrec_ce            hr 0.4600 ehr 0.4550 kl 1.725 ep 40/40 106s
+[17/107    420s] seed 2 sasrec_ce            hr 0.4457 ehr 0.4500 kl 1.706 ep 30/40 102s
+[18/107    505s] seed 2 size16000:sasrec_ce  hr 0.5199 ehr 0.5195 kl 1.125 ep 40/40 446s
+[19/107    510s] seed 1 size16000:sasrec_ce  hr 0.5131 ehr 0.5123 kl 1.209 ep 35/40 448s
+[20/107    514s] seed 0 size16000:sasrec_ce  hr 0.5278 ehr 0.5255 kl 1.163 ep 40/40 454s
+[21/107    555s] seed 3 sasrec_ce            hr 0.4412 ehr 0.4469 kl 1.735 ep 40/40 131s
+[22/107    616s] seed 0 sasrec_bce1          hr 0.3493 ehr 0.3480 kl 2.527 ep 40/40 102s
+[23/107    620s] seed 1 sasrec_bce1          hr 0.3498 ehr 0.3469 kl 2.588 ep 40/40 102s
+[24/107    629s] seed 4 sasrec_ce            hr 0.4445 ehr 0.4490 kl 1.700 ep 40/40 119s
+[25/107    641s] seed 2 sasrec_bce1          hr 0.3438 ehr 0.3401 kl 2.544 ep 40/40 82s
+[26/107    698s] seed 3 sasrec_bce1          hr 0.3455 ehr 0.3398 kl 2.588 ep 40/40 77s
+[27/107    708s] seed 4 sasrec_bce1          hr 0.3335 ehr 0.3344 kl 2.542 ep 35/40 84s
+[28/107    787s] seed 1 sasrec_bce64         hr 0.4527 ehr 0.4475 kl 1.753 ep 40/40 142s
+[29/107    790s] seed 0 sasrec_bce64         hr 0.4505 ehr 0.4533 kl 1.701 ep 40/40 158s
+[30/107    842s] seed 2 sasrec_bce64         hr 0.4400 ehr 0.4440 kl 1.731 ep 40/40 141s
+[31/107    861s] seed 3 sasrec_bce64         hr 0.4355 ehr 0.4388 kl 1.767 ep 40/40 149s
+[32/107    929s] seed 4 sasrec_bce64         hr 0.4353 ehr 0.4378 kl 1.730 ep 40/40 139s
+[33/107    940s] seed 0 sasrec_gbce64        hr 0.4432 ehr 0.4492 kl 1.659 ep 40/40 146s
+[34/107    994s] seed 1 sasrec_gbce64        hr 0.4502 ehr 0.4450 kl 1.700 ep 40/40 148s
+[35/107   1004s] seed 2 sasrec_gbce64        hr 0.4417 ehr 0.4420 kl 1.682 ep 40/40 139s
+[36/107   1075s] seed 3 sasrec_gbce64        hr 0.4318 ehr 0.4348 kl 1.727 ep 40/40 143s
+[37/107   1082s] seed 4 sasrec_gbce64        hr 0.4285 ehr 0.4345 kl 1.689 ep 40/40 139s
+[38/107   1138s] seed 0 sasrec_ss64          hr 0.4585 ehr 0.4569 kl 2.574 ep 35/40 141s
+[39/107   1147s] seed 1 sasrec_ss64          hr 0.4545 ehr 0.4488 kl 2.641 ep 30/40 140s
+[40/107   1195s] seed 0 gru_ce               hr 0.4675 ehr 0.4654 kl 1.530 ep 20/35 45s
+[41/107   1220s] seed 2 sasrec_ss64          hr 0.4477 ehr 0.4489 kl 2.710 ep 40/40 141s
+[42/107   1225s] seed 3 sasrec_ss64          hr 0.4380 ehr 0.4436 kl 2.667 ep 40/40 139s
+[43/107   1248s] seed 1 gru_ce               hr 0.4715 ehr 0.4648 kl 1.543 ep 30/40 50s
+[44/107   1274s] seed 2 gru_ce               hr 0.4585 ehr 0.4640 kl 1.533 ep 30/40 50s
+[45/107   1276s] seed 4 sasrec_ss64          hr 0.4425 ehr 0.4458 kl 2.668 ep 40/40 135s
+[46/107   1279s] seed 3 gru_ce               hr 0.4567 ehr 0.4551 kl 1.562 ep 30/40 50s
+[47/107   1305s] seed 0 gru_bce1             hr 0.3132 ehr 0.3141 kl 2.393 ep 40/40 28s
+[48/107   1305s] seed 4 gru_ce               hr 0.4607 ehr 0.4620 kl 1.529 ep 25/40 54s
+[49/107   1309s] seed 2 gru_bce1             hr 0.3040 ehr 0.3044 kl 2.427 ep 35/40 27s
+[50/107   1309s] seed 1 gru_bce1             hr 0.3195 ehr 0.3142 kl 2.421 ep 40/40 29s
+[51/107   1338s] seed 3 gru_bce1             hr 0.2970 ehr 0.2971 kl 2.430 ep 40/40 28s
+[52/107   1340s] seed 4 gru_bce1             hr 0.3010 ehr 0.3109 kl 2.393 ep 40/40 31s
+[53/107   1401s] seed 1 sasrec_bce16         hr 0.4392 ehr 0.4369 kl 1.964 ep 40/40 87s
+[54/107   1404s] seed 0 sasrec_bce16         hr 0.4410 ehr 0.4426 kl 1.920 ep 40/40 91s
+[55/107   1426s] seed 2 sasrec_bce16         hr 0.4318 ehr 0.4317 kl 1.948 ep 40/40 85s
+[56/107   1435s] seed 3 sasrec_bce16         hr 0.4215 ehr 0.4294 kl 1.970 ep 40/40 91s
+[57/107   1488s] seed 4 sasrec_bce16         hr 0.4220 ehr 0.4279 kl 1.930 ep 40/40 84s
+[58/107   1741s] seed 0 sasrec_bce256        hr 0.4555 ehr 0.4521 kl 1.639 ep 40/40 334s
+[59/107   1759s] seed 1 sasrec_bce256        hr 0.4462 ehr 0.4455 kl 1.691 ep 40/40 329s
+[60/107   1765s] seed 2 sasrec_bce256        hr 0.4387 ehr 0.4430 kl 1.668 ep 40/40 327s
+[61/107   1825s] seed 3 sasrec_bce256        hr 0.4315 ehr 0.4352 kl 1.718 ep 40/40 334s
+[62/107   1899s] seed 0 sasrec_gbce64_t1     hr 0.4335 ehr 0.4386 kl 1.701 ep 40/40 137s
+[63/107   1907s] seed 1 sasrec_gbce64_t1     hr 0.4338 ehr 0.4342 kl 1.752 ep 40/40 139s
+[64/107   1965s] seed 2 sasrec_gbce64_t1     hr 0.4310 ehr 0.4304 kl 1.742 ep 40/40 136s
+[65/107   2045s] seed 0 sasrec_ss1           hr 0.3493 ehr 0.3492 kl 19.807 ep 40/40 76s
+[66/107   2054s] seed 3 sasrec_gbce64_t1     hr 0.4168 ehr 0.4232 kl 1.788 ep 40/40 151s
+[67/107   2059s] seed 4 sasrec_gbce64_t1     hr 0.4183 ehr 0.4240 kl 1.747 ep 40/40 149s
+[68/107   2081s] seed 4 sasrec_bce256        hr 0.4355 ehr 0.4393 kl 1.675 ep 40/40 337s
+[69/107   2137s] seed 2 sasrec_ss1           hr 0.3402 ehr 0.3417 kl 20.470 ep 40/40 79s
+[70/107   2146s] seed 1 sasrec_ss1           hr 0.3410 ehr 0.3442 kl 19.186 ep 35/40 98s
+[71/107   2160s] seed 4 sasrec_ss1           hr 0.3305 ehr 0.3351 kl 19.462 ep 40/40 75s
+[72/107   2162s] seed 3 sasrec_ss1           hr 0.3387 ehr 0.3425 kl 20.437 ep 40/40 99s
+[73/107   2491s] seed 0 sasrec_ss256         hr 0.4577 ehr 0.4602 kl 1.861 ep 40/40 350s
+[74/107   2499s] seed 1 sasrec_ss256         hr 0.4652 ehr 0.4566 kl 1.888 ep 40/40 348s
+[75/107   2501s] seed 2 sasrec_ss256         hr 0.4550 ehr 0.4526 kl 1.897 ep 40/40 338s
+[76/107   2528s] seed 3 sasrec_ss256         hr 0.4407 ehr 0.4453 kl 1.932 ep 40/40 362s
+[77/107   2640s] seed 1 sasrec_ss64_nocorr   hr 0.4527 ehr 0.4481 kl 1.795 ep 30/40 133s
+[78/107   2651s] seed 0 sasrec_ss64_nocorr   hr 0.4500 ehr 0.4527 kl 1.752 ep 40/40 148s
+[79/107   2674s] seed 2 sasrec_ss64_nocorr   hr 0.4410 ehr 0.4451 kl 1.788 ep 40/40 143s
+[80/107   2743s] seed 0 ce_1layer            hr 0.4512 ehr 0.4544 kl 1.716 ep 40/40 66s
+[81/107   2784s] seed 4 sasrec_ss64_nocorr   hr 0.4402 ehr 0.4409 kl 1.771 ep 30/40 130s
+[82/107   2787s] seed 3 sasrec_ss64_nocorr   hr 0.4392 ehr 0.4393 kl 1.793 ep 40/40 144s
+[83/107   2815s] seed 1 ce_1layer            hr 0.4532 ehr 0.4451 kl 1.765 ep 35/40 68s
+[84/107   2834s] seed 4 sasrec_ss256         hr 0.4457 ehr 0.4481 kl 1.873 ep 35/40 340s
+[85/107   2852s] seed 2 ce_1layer            hr 0.4442 ehr 0.4449 kl 1.752 ep 35/40 64s
+[86/107   2859s] seed 3 ce_1layer            hr 0.4340 ehr 0.4376 kl 1.778 ep 40/40 68s
+[87/107   2886s] seed 4 ce_1layer            hr 0.4397 ehr 0.4380 kl 1.750 ep 35/40 68s
+[88/107   2908s] seed 0 ce_noffn             hr 0.4447 ehr 0.4498 kl 1.691 ep 40/40 69s
+[89/107   2925s] seed 2 ce_noffn             hr 0.4492 ehr 0.4444 kl 1.721 ep 40/40 63s
+[90/107   2926s] seed 1 ce_noffn             hr 0.4480 ehr 0.4461 kl 1.727 ep 40/40 71s
+[91/107   2963s] seed 3 ce_noffn             hr 0.4343 ehr 0.4381 kl 1.740 ep 40/40 74s
+[92/107   2973s] seed 4 ce_noffn             hr 0.4333 ehr 0.4339 kl 1.722 ep 30/40 62s
+[93/107   3017s] seed 0 ce_nopos             hr 0.4610 ehr 0.4605 kl 1.669 ep 35/40 88s
+[94/107   3025s] seed 1 ce_nopos             hr 0.4567 ehr 0.4539 kl 1.714 ep 30/40 95s
+[95/107   3064s] seed 2 ce_nopos             hr 0.4520 ehr 0.4543 kl 1.691 ep 40/40 97s
+[96/107   3067s] seed 3 ce_nopos             hr 0.4437 ehr 0.4465 kl 1.726 ep 30/40 90s
+[97/107   3101s] seed 0 ce_untied            hr 0.4713 ehr 0.4720 kl 1.720 ep 15/30 73s
+[98/107   3116s] seed 4 ce_nopos             hr 0.4505 ehr 0.4513 kl 1.696 ep 40/40 96s
+[99/107   3129s] seed 1 ce_untied            hr 0.4635 ehr 0.4610 kl 1.757 ep 10/25 61s
+[100/107   3131s] seed 2 ce_untied            hr 0.4622 ehr 0.4634 kl 1.756 ep 15/30 62s
+[101/107   3177s] seed 3 ce_untied            hr 0.4510 ehr 0.4572 kl 1.790 ep 15/30 72s
+[102/107   3183s] seed 4 ce_untied            hr 0.4587 ehr 0.4572 kl 1.719 ep 10/25 64s
+[103/107   3207s] seed 1 ce_context5          hr 0.4758 ehr 0.4692 kl 1.557 ep 40/40 73s
+[104/107   3219s] seed 0 ce_context5          hr 0.4622 ehr 0.4713 kl 1.532 ep 40/40 87s
+[105/107   3267s] seed 2 ce_context5          hr 0.4650 ehr 0.4686 kl 1.528 ep 40/40 87s
+[106/107   3273s] seed 3 ce_context5          hr 0.4630 ehr 0.4619 kl 1.550 ep 40/40 86s
+[107/107   3281s] seed 4 ce_context5          hr 0.4565 ehr 0.4639 kl 1.560 ep 40/40 71s
