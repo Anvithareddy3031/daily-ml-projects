@@ -1,0 +1,19 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "dims": [2, 16, 64],
+  "n_modes": 8,
+  "radius": 4.0,
+  "mode_std": 0.3,
+  "width": 256,
+  "depth": 3,
+  "steps": 4000,
+  "batch": 256,
+  "lr": 0.002,
+  "ot_batches": [16, 64, 256, 1024],
+  "reflow_pairs": 50000,
+  "reflow_gen_steps": 50,
+  "n_eval": 4000,
+  "n_proj": 256,
+  "nfe": [1, 2, 4, 8, 16, 64],
+  "workers": 4
+}
